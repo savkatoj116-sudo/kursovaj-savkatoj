@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЕвроПотолок — натяжные потолки</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="logo">ЕвроПотолок</div>
+      <nav class="desktop-nav">
+        <a href="#hero">Главная</a>
+        <a href="#materials">Каталог</a>
+        <a href="#calculator">Расчет</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="cta" href="#contact">Заказать замер</a>
+      <button class="burger-menu" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-overlay"></div>
+    <nav class="mobile-nav">
+      <a href="#hero">Главная</a>
+      <a href="#materials">Каталог</a>
+      <a href="#calculator">Расчет</a>
+      <a href="#contact">Контакты</a>
+      <a class="mobile-cta" href="#contact">Заказать замер</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Натяжные потолки в вашем стиле</p>
+          <h1>ЕвроПотолок — натяжные потолки вашей мечты</h1>
+          <p class="subtitle">Быстро, качественно, с гарантией</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#calculator">Рассчитать стоимость</a>
+            <a class="btn ghost" href="#materials">Посмотреть портфолио</a>
+          </div>
+          <div class="badges">
+            <span>Быстрая установка</span>
+            <span>Качественные материалы</span>
+            <span>Гарантия 5 лет</span>
+            <span>Индивидуальный дизайн</span>
+          </div>
+        </div>
+        <div class="hero-visual card">
+          <div class="hero-image" role="img" aria-label="Интерьер с натяжным потолком"></div>
+          <div class="stat">
+            <strong>1200+</strong>
+            <p>Установленных потолков</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" class="section light">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Каталог материалов</p>
+          <h2>Ткани и пленки для потолков</h2>
+          <p class="subtitle">Матовые, глянцевые, сатиновые и фотопечать</p>
+        </div>
+        <div class="materials-grid">
+          <article class="card material" data-animate>
+            <div class="material-img matte"></div>
+            <div>
+              <h3>Матовый</h3>
+              <p>Ровная фактура без бликов. Подходит для классических интерьеров и скрытия неровностей.</p>
+            </div>
+          </article>
+          <article class="card material" data-animate>
+            <div class="material-img gloss"></div>
+            <div>
+              <h3>Глянцевый</h3>
+              <p>Зеркальный эффект визуально увеличивает пространство и добавляет света.</p>
+            </div>
+          </article>
+          <article class="card material" data-animate>
+            <div class="material-img satin"></div>
+            <div>
+              <h3>Сатиновый</h3>
+              <p>Мягкое перламутровое сияние. Современный выбор для элегантных комнат.</p>
+            </div>
+          </article>
+          <article class="card material" data-animate>
+            <div class="material-img photo"></div>
+            <div>
+              <h3>Фотопечать</h3>
+              <p>Уникальный дизайн с индивидуальными изображениями и точной цветопередачей.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calculator" class="section">
+      <div class="container calculator card" data-animate>
+        <div class="calc-text">
+          <p class="eyebrow">Расчет стоимости</p>
+          <h2>Узнайте цену за 1 минуту</h2>
+          <p class="subtitle">Укажите параметры — мы покажем ориентировочную стоимость.</p>
+        </div>
+        <form id="calc-form" class="calc-form" novalidate>
+          <label>
+            Площадь потолка, м²
+            <input type="number" id="area" name="area" min="5" max="500" step="1" placeholder="Например, 25" required />
+          </label>
+          <label>
+            Тип материала
+            <select id="material" name="material" required>
+              <option value="matte">Матовый</option>
+              <option value="gloss">Глянцевый</option>
+              <option value="satin">Сатиновый</option>
+              <option value="photo">Фотопечать</option>
+            </select>
+          </label>
+          <label>
+            Сложность установки
+            <select id="complexity" name="complexity" required>
+              <option value="standard">Стандартная</option>
+              <option value="complex">Сложная</option>
+              <option value="premium">Премиум</option>
+            </select>
+          </label>
+          <button type="submit" class="btn primary">Рассчитать</button>
+        </form>
+        <div id="calc-result" class="calc-result" aria-live="polite">
+          Введите параметры, чтобы увидеть расчет.
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section light">
+      <div class="container contact-grid card" data-animate>
+        <div>
+          <p class="eyebrow">Заказ замера</p>
+          <h2>Оставьте заявку — мы перезвоним</h2>
+          <p class="subtitle">Ответим на вопросы, уточним детали и согласуем удобное время.</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Ваше имя" required />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required />
+          </label>
+          <label>
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Опишите задачу" required></textarea>
+          </label>
+          <button type="submit" class="btn primary">Отправить заявку</button>
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">ЕвроПотолок</div>
+        <p>Натяжные потолки под ключ: проект, монтаж, гарантия 5 лет.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Тел.: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@evropotolok.ru">info@evropotolok.ru</a></p>
+      </div>
+      <div>
+        <h4>Адрес</h4>
+        <p>Москва, ул. Примерная, 10</p>
+        <a href="#">Политика конфиденциальности</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="VK">VK</a>
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="YouTube">YT</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
